@@ -1,0 +1,17 @@
+@import 'tailwindcss';
+@import 'konsta/react/theme.css';
+
+@theme {
+  --color-brand-primary: #0062cc;
+}
+
+html, body, #root { height: 100%; }
+body {
+  margin: 0;
+  background: #f2f2f7;
+  color: #111;
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', Inter, system-ui, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior: none;
+}
+button { font: inherit; cursor: pointer; }
